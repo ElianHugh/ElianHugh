@@ -1,10 +1,10 @@
 ## Hi! 👋 I'm Elian
 
-#### I work in data consulting and migration
-I studied forensic psychology & open science for my undergraduate, and am currently studying a Masters of Data Science. 
+#### I work in research and data consulting
+I studied an undergraduate in forensic psychology & open science, and a Masters of Data Science. I currently research quantum machine learning applications in generative design.
 
 #### 🔭 What I do
-I enjoy making tools that help developers out! I mainly code in R and typescript, much of my code on github will either be package development or tinkering with vscode extensions
+I enjoy making tools that help developers out! I mainly code in R, Python, and typescript, much of my code on github will either be package development or tinkering with vscode extensions
 
 #### 🌱 Some things I've developed
   - Workspace viewer in [vscode-R](https://github.com/Ikuyadeu/vscode-R) 
@@ -17,7 +17,6 @@ I enjoy making tools that help developers out! I mainly code in R and typescript
   - [{rsx}](https://github.com/ElianHugh/rsx), a package for encapsulated Shiny modules in R
 
 #### 📫 Socials
-- 🐦 [Twitter](https://twitter.com/ElianHugh)
 - 🐘 [Mastodon](https://fosstodon.org/@elianhugh)
 - 🔬 [ORCID](https://orcid.org/0000-0001-8008-3165)
 - 🔬 [OSF](https://osf.io/g5cm4/)
